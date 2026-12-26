@@ -1,0 +1,6 @@
+{"network": "18V_55N_Wireless", "gamma": 0.25, "beta_inv_s": 300, "l1": 0.001, "THP_F1": 0.5234, "F1_at_kTHP": 0.37383177570093457, "dir_acc_rev": 0.5}
+{"network": "18V_55N_Wireless", "gamma": 4.0, "beta_inv_s": 300, "l1": 0.001, "THP_F1": 0.5234, "F1_at_kTHP": 0.3364485981308411, "dir_acc_rev": 0.5}
+{"network": "24V_439N_Microwave", "gamma": 0.25, "beta_inv_s": 30, "l1": 0.0001, "THP_F1": 0.3519, "F1_at_kTHP": 0.25925925925925924, "dir_acc_rev": 0.6666666666666666}
+{"network": "24V_439N_Microwave", "gamma": 4.0, "beta_inv_s": 30, "l1": 0.0001, "THP_F1": 0.3519, "F1_at_kTHP": 0.25925925925925924, "dir_acc_rev": 0.6666666666666666}
+{"network": "25V_474N_Microwave", "gamma": 0.25, "beta_inv_s": 30, "l1": 0.001, "THP_F1": 0.2661, "F1_at_kTHP": 0.13761467889908258, "dir_acc_rev": 0.5925925925925926}
+{"network": "25V_474N_Microwave", "gamma": 4.0, "beta_inv_s": 30, "l1": 0.001, "THP_F1": 0.2661, "F1_at_kTHP": 0.1743119266055046, "dir_acc_rev": 0.5555555555555556}

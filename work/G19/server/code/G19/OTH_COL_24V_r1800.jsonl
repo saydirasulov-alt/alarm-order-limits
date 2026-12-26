@@ -1,0 +1,5 @@
+{"tag": "COL_24V_r1800", "beta_inv_s": 30, "offsets": true, "heldout": 8.010551868151946, "objective": 7.929492824622507, "pairs": 21010, "events": 4042, "secs": 66}
+{"tag": "COL_24V_r1800", "beta_inv_s": 60, "offsets": true, "heldout": 8.484836550150414, "objective": 8.410017737638718, "pairs": 21010, "events": 4042, "secs": 65}
+{"tag": "COL_24V_r1800", "beta_inv_s": 120, "offsets": true, "heldout": 9.024752153189457, "objective": 8.971864130911811, "pairs": 21010, "events": 4042, "secs": 65}
+{"tag": "COL_24V_r1800", "beta_inv_s": 300, "offsets": true, "heldout": 10.01329283289896, "objective": 9.965359227137558, "pairs": 22928, "events": 4042, "secs": 68}
+{"tag": "COL_24V_r1800", "beta_inv_s": 30, "offsets": false, "heldout": 8.090858342775684, "objective": 8.003906905166343, "pairs": 21010, "events": 4042, "secs": 55}

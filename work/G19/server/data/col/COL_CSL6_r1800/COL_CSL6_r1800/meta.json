@@ -1,0 +1,1 @@
+{"name": "CSL6", "rho": 1800.0, "t0": 0.0, "train_days": 15.5, "n_dev": 65, "events_all": 492877, "events_kept": 8270, "train_kept": 3811, "train_orig": 244860}

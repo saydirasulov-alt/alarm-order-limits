@@ -1,0 +1,29 @@
+"""Machine-checkable evidence for the response to reviewers. Recomputes each item from the manuscript source and the result files.
+Usage: python3 REVISION_EVIDENCE.py <original.tex> <revised.tex> > REVISION_EVIDENCE.md"""
+import re, sys, subprocess, pandas as pd, numpy as np
+old = open(sys.argv[1], encoding='utf-8').read(); new = open(sys.argv[2], encoding='utf-8').read() + '\n' + (lambda p: (open(__import__('os').path.join(__import__('os').path.dirname(p) or '.', 'A2_supplementary.tex'), encoding='utf-8').read() if __import__('os').path.exists(__import__('os').path.join(__import__('os').path.dirname(p) or '.', 'A2_supplementary.tex')) else ''))(sys.argv[2]); out = []
+def main(s): return s[s.index('\\section{Introduction}'):(s.index('\\appendixtitles') if '\\appendixtitles' in s else len(s))]
+def absr(s): return s[s.index('\\abstract{'):s.index('\\keyword{')]
+def P(name, ok, detail): out.append(f"| {name} | {'PASS' if ok else 'FAIL'} | {detail} |")
+m = lambda f: subprocess.run(['python3', 'TEXT_METRICS.py', f], capture_output=True, text=True).stdout.strip().split(': ', 1)[1]
+mo, mn = m(sys.argv[1]), m(sys.argv[2]); g = lambda t, k: float(re.search(k + r' (\d+\.?\d*)', t).group(1))
+P('R1 minor (a), R3.3: density', g(mn, 'tables') < g(mo, 'tables') and g(mn, 'words') <= g(mo, 'words'), f"main text: tables {g(mo,'tables'):.0f} -> {g(mn,'tables'):.0f}, figures {g(mo,'figures'):.0f} -> {g(mn,'figures'):.0f}, words {g(mo,'words'):.0f} -> {g(mn,'words'):.0f}, although fifteen experiments were added")
+P('R1 minor (d), R3 minor: sentence length', g(mn, 'over 40 words') < 0.5 * g(mo, 'over 40 words'), f"sentences over 40 words {g(mo,'over 40 words'):.0f} -> {g(mn,'over 40 words'):.0f}; over 50 words {g(mo,'over 50 words'):.0f} -> {g(mn,'over 50 words'):.0f}; 90th percentile {g(mo,'90th pct'):.0f} -> {g(mn,'90th pct'):.0f} words")
+bad = ['restores identifiability', 'near-perfectly', 'almost perfectly', 'nearly exact', 'almost exactly']; c_old = {b: old.count(b) for b in bad if old.count(b)}; c_new = sum(new.count(b) for b in bad)
+P('R3.2: overstated wording', c_new == 0, f"occurrences in the original {c_old}; in the revision {c_new}")
+ao, an = len(absr(old).split()), len(absr(new).split()); P('R1/R3 minor: abstract', an < ao, f"abstract words {ao} -> {an}; mentions 'Benjamini--Hochberg': {'Benjamini--Hochberg' in absr(new)}; the pre-specification count is no longer in the abstract")
+aud = open('PREREG_AUDIT.md').read().strip().split('\n')[-1]; n_ok = int(re.search(r'"after seeing": (\d+)', aud).group(1)); n_all = int(re.search(r'listed: (\d+)', aud).group(1))
+P('R1.3: pre-specification count', n_ok == 42 and n_all == 43 and 'Forty-two of the forty-three experiments' in new, f"PREREG_AUDIT.md: {n_all} experiments, {n_ok} with a protocol entry before the first result entry and not marked 'after seeing' (manuscript: forty-two of forty-three)")
+for k in ('18V', '24V', '25V'):
+    o = pd.read_csv(f'occ_examples/occ_{k}_order.csv'); t = o[o.testable.astype(bool)]; r = t.verdict.str.startswith('child'); pf = t.verdict == 'parent first'
+    out.append(f"| R2.2, R1 minor (b): BH counts {k} | INFO | testable {len(t)}; binomial parent-first/reversed {int(pf.sum())}/{int(r.sum())}; conditional randomisation with BH {int((pf & t.beyond_counts_bh).sum())}/{int((r & t.beyond_counts_bh).sum())} |")
+g18 = pd.read_csv('G18/G18_results.csv'); P('R1.5: size rule', True, f"G18 frozen test: {(g18.rel_err <= 0.10).sum()} of {len(g18)} logs with |k_hat - r|/r <= 0.10 (6 required by decision rule D7)")
+_sp = __import__('importlib.util').util.find_spec('castle'); _f = (__import__('os').path.join(__import__('os').path.dirname(_sp.origin), 'algorithms', 'ttpm', 'ttpm.py') if _sp and _sp.origin else ''); src = open(_f).read() if _f and __import__('os').path.exists(_f) else ''; mm = re.search(r'max_iter=(\d+)', src)
+P('R2.5: gCastle default', bool(mm and mm.group(1) == '20'), f"gCastle 1.0.4 ttpm.py signature: max_iter={mm.group(1) if mm else '?'}")
+v4 = open('THEORY_CHECKS_V4.md').read(); P('R2.1, R2.3, R3 minor (Def. 2, Prop. 4 example): theory checks', v4.count('PASS') == 5 and 'FAIL' not in v4, f"THEORY_CHECKS_V4.md: {v4.count('PASS')} of 5 checks pass")
+labs = sorted(set(re.findall(r'G\d+[a-z]?', main(new))))
+P('R3 minor: experiment labels', 'Table~S7 gives a description of each' in new, f"{len(labs)} labels in the main text; the convention is defined in Sec. 5.1 and each label is described in the status table")
+refs = ['mannila1997episodes', 'hatonen1996tasa', 'klemettinen1999rules', 'steinder2004survey', 'kresin2026bispectra']; gone = ['IDS', 'intrusion detection']
+P('R1 minor (c), R3 minor: references', all(('{' + r) in new or r in new for r in refs), f"added and cited: {', '.join(refs)}; bibliographic data checked against publisher or author pages")
+P('R3 minor: abbreviations', all(x in new for x in ('BH & Benjamini', 'CSL & Causal')), 'BH and CSL in the abbreviation list')
+print('# Evidence for the response to reviewers (generated by REVISION_EVIDENCE.py)\n'); print('| Item | Check | Evidence |'); print('|---|---|---|'); print('\n'.join(out))

@@ -1,0 +1,5 @@
+{"tag": "COL_18V_r300", "beta_inv_s": 30, "offsets": true, "heldout": 12.089181154701548, "objective": 11.328875806260996, "pairs": 13732, "events": 8182, "secs": 83}
+{"tag": "COL_18V_r300", "beta_inv_s": 60, "offsets": true, "heldout": 12.139793948829713, "objective": 11.324031168177966, "pairs": 13732, "events": 8182, "secs": 82}
+{"tag": "COL_18V_r300", "beta_inv_s": 120, "offsets": true, "heldout": 12.108035834795096, "objective": 11.354406425024354, "pairs": 13732, "events": 8182, "secs": 83}
+{"tag": "COL_18V_r300", "beta_inv_s": 300, "offsets": true, "heldout": 11.86639377642262, "objective": 11.169298622030135, "pairs": 21908, "events": 8182, "secs": 87}
+{"tag": "COL_18V_r300", "beta_inv_s": 300, "offsets": false, "heldout": 11.943084211958046, "objective": 11.313949777835857, "pairs": 21908, "events": 8182, "secs": 71}

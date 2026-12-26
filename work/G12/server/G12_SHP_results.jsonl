@@ -1,0 +1,6 @@
+{"n_ref": 97, "n_scored": 141, "F1_at_k": 0.4329896907216495, "own_edges": 141, "own_F1": 0.35294117647058826, "dir_acc_all": 0.4329896907216495, "n_rev": 0, "dir_acc_rev": NaN, "dataset": 1, "method": "SHP", "secs": 5241}
+{"n_ref": 150, "n_scored": 232, "F1_at_k": 0.54, "own_edges": 232, "own_F1": 0.44502617801047123, "dir_acc_all": 0.5666666666666667, "n_rev": 0, "dir_acc_rev": NaN, "dataset": 2, "method": "SHP", "secs": 10259}
+{"n_ref": 65, "n_scored": 91, "F1_at_k": 0.5384615384615384, "own_edges": 91, "own_F1": 0.48717948717948717, "dir_acc_all": 0.5846153846153846, "n_rev": 0, "dir_acc_rev": NaN, "dataset": 3, "method": "SHP", "secs": 2175}
+{"n_ref": 83, "n_scored": 54, "F1_at_k": 0.32116788321167883, "own_edges": 54, "own_F1": 0.32116788321167883, "dir_acc_all": 0.26506024096385544, "n_rev": 8, "dir_acc_rev": 0.125, "dataset": 4, "method": "SHP", "secs": 568}
+{"n_ref": 93, "n_scored": 354, "F1_at_k": 0.7204301075268817, "own_edges": 354, "own_F1": 0.38926174496644295, "dir_acc_all": 0.9354838709677419, "n_rev": 0, "dir_acc_rev": NaN, "dataset": 5, "method": "SHP", "secs": 43181}
+{"n_ref": 55, "n_scored": 32, "F1_at_k": 0.16091954022988506, "own_edges": 32, "own_F1": 0.16091954022988506, "dir_acc_all": 0.12727272727272726, "n_rev": 5, "dir_acc_rev": 0.0, "dataset": 6, "method": "SHP", "secs": 1122}

@@ -1,0 +1,5 @@
+{"tag": "SWAP_18V", "beta_inv_s": 30, "offsets": true, "heldout": 11.156705756022493, "objective": 10.47681091054961, "pairs": 100112, "events": 23515, "secs": 221}
+{"tag": "SWAP_18V", "beta_inv_s": 60, "offsets": true, "heldout": 10.764835973850936, "objective": 10.366889946694453, "pairs": 100112, "events": 23515, "secs": 219}
+{"tag": "SWAP_18V", "beta_inv_s": 120, "offsets": true, "heldout": 10.462372106031276, "objective": 10.192222457850328, "pairs": 100112, "events": 23515, "secs": 220}
+{"tag": "SWAP_18V", "beta_inv_s": 300, "offsets": true, "heldout": 10.303080625023338, "objective": 10.004592787481393, "pairs": 172538, "events": 23515, "secs": 246}
+{"tag": "SWAP_18V", "beta_inv_s": 300, "offsets": false, "heldout": 10.327245884530793, "objective": 10.015224599690335, "pairs": 172538, "events": 23515, "secs": 220}

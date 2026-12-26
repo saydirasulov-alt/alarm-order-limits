@@ -1,0 +1,16 @@
+# Python 3.11 (tested), CPU only
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+networkx==3.2.1
+jax[cpu]==0.4.30
+tqdm
+tabulate
+matplotlib
+# gcastle 1.0.4 is installed with --no-deps:  pip install --no-deps gcastle==1.0.4
+# SHP (G10, G12): git clone https://github.com/DMIRLAB-Group/SHP ext/SHP && git -C ext/SHP checkout ab5523b6c93e441b1b3303723a09f4730e1f9836  (no licence file; not redistributed)
+
+# Editable vector Figure 1 rendering
+svgwrite==1.4.3
+cairosvg==2.8.2

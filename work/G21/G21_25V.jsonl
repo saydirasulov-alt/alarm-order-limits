@@ -1,0 +1,15 @@
+{"network": "25V", "days": 3, "strength": 0.3, "seed": 0, "events": 27633, "F1_vs_Dg": 0.75, "order_acc": 0.7905405405405406, "disp_roots": 0.9958707658380798, "disp_nonroots": 1.002169176062421}
+{"network": "25V", "days": 3, "strength": 0.3, "seed": 1, "events": 27620, "F1_vs_Dg": 0.6486486486486487, "order_acc": 0.6891891891891891, "disp_roots": 0.9958470208448118, "disp_nonroots": 0.9999278767693035}
+{"network": "25V", "days": 3, "strength": 0.3, "seed": 2, "events": 27845, "F1_vs_Dg": 0.6486486486486487, "order_acc": 0.6891891891891891, "disp_roots": 0.9937262546815642, "disp_nonroots": 1.0020317960205787}
+{"network": "25V", "days": 12, "strength": 0.3, "seed": 0, "events": 110951, "F1_vs_Dg": 0.7837837837837838, "order_acc": 0.7905405405405406, "disp_roots": 0.9995926116792462, "disp_nonroots": 1.000981615905226}
+{"network": "25V", "days": 12, "strength": 0.3, "seed": 1, "events": 110937, "F1_vs_Dg": 0.8378378378378378, "order_acc": 0.8445945945945946, "disp_roots": 0.9977320978778326, "disp_nonroots": 1.002339657413762}
+{"network": "25V", "days": 12, "strength": 0.3, "seed": 2, "events": 111802, "F1_vs_Dg": 0.7027027027027027, "order_acc": 0.7027027027027027, "disp_roots": 0.9999981911509599, "disp_nonroots": 1.0029491883100063}
+{"network": "25V", "days": 24, "strength": 0.3, "seed": 0, "events": 221680, "F1_vs_Dg": 0.777027027027027, "order_acc": 0.777027027027027, "disp_roots": 0.9996441758750028, "disp_nonroots": 1.0025320019779476}
+{"network": "25V", "days": 24, "strength": 0.3, "seed": 1, "events": 221613, "F1_vs_Dg": 0.8243243243243243, "order_acc": 0.831081081081081, "disp_roots": 0.9984486748713153, "disp_nonroots": 1.0016250183230542}
+{"network": "25V", "days": 24, "strength": 0.3, "seed": 2, "events": 221856, "F1_vs_Dg": 0.7972972972972973, "order_acc": 0.7972972972972973, "disp_roots": 0.9994937045279676, "disp_nonroots": 1.0028248178558383}
+{"network": "25V", "days": 3, "strength": 0.6, "seed": 0, "events": 28544, "F1_vs_Dg": 0.7162162162162162, "order_acc": 0.7364864864864865, "disp_roots": 1.0069101389557327, "disp_nonroots": 1.004431411857583}
+{"network": "25V", "days": 3, "strength": 0.6, "seed": 1, "events": 29396, "F1_vs_Dg": 0.722972972972973, "order_acc": 0.7702702702702703, "disp_roots": 0.994656787789627, "disp_nonroots": 1.0057035902129745}
+{"network": "25V", "days": 3, "strength": 0.6, "seed": 2, "events": 29211, "F1_vs_Dg": 0.6283783783783784, "order_acc": 0.6621621621621622, "disp_roots": 0.9982220692298377, "disp_nonroots": 1.0064509173340117}
+{"network": "25V", "days": 3, "strength": 0.9, "seed": 0, "events": 30259, "F1_vs_Dg": 0.7297297297297297, "order_acc": 0.8108108108108109, "disp_roots": 0.995772277187183, "disp_nonroots": 1.0162677602249424}
+{"network": "25V", "days": 3, "strength": 0.9, "seed": 1, "events": 31325, "F1_vs_Dg": 0.8108108108108109, "order_acc": 0.8851351351351351, "disp_roots": 0.998153236893205, "disp_nonroots": 1.0207074527837892}
+{"network": "25V", "days": 3, "strength": 0.9, "seed": 2, "events": 30525, "F1_vs_Dg": 0.7094594594594594, "order_acc": 0.7635135135135135, "disp_roots": 0.9956976529018899, "disp_nonroots": 1.0193099052334436}

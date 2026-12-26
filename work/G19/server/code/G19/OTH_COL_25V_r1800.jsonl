@@ -1,0 +1,5 @@
+{"tag": "COL_25V_r1800", "beta_inv_s": 30, "offsets": true, "heldout": 7.209282495260333, "objective": 7.345396565208127, "pairs": 46738, "events": 7876, "secs": 90}
+{"tag": "COL_25V_r1800", "beta_inv_s": 60, "offsets": true, "heldout": 7.7311822117417135, "objective": 7.832963634263508, "pairs": 46738, "events": 7876, "secs": 91}
+{"tag": "COL_25V_r1800", "beta_inv_s": 120, "offsets": true, "heldout": 8.282462568247809, "objective": 8.349202863386479, "pairs": 46738, "events": 7876, "secs": 80}
+{"tag": "COL_25V_r1800", "beta_inv_s": 300, "offsets": true, "heldout": 9.077090749831802, "objective": 9.0792317484561, "pairs": 51566, "events": 7876, "secs": 77}
+{"tag": "COL_25V_r1800", "beta_inv_s": 30, "offsets": false, "heldout": 7.273013198064213, "objective": 7.417419469272227, "pairs": 46738, "events": 7876, "secs": 60}

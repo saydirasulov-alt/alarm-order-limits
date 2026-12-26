@@ -1,0 +1,1 @@
+{"name": "18V", "rho": 1800.0, "t0": 30685.0, "train_days": 120.0, "n_dev": 55, "events_all": 34838, "events_kept": 15417, "train_kept": 5180, "train_orig": 11323}

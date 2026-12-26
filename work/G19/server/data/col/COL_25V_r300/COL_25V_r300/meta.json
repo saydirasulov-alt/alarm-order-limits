@@ -1,0 +1,1 @@
+{"name": "25V", "rho": 300.0, "t0": 15.0, "train_days": 3.0, "n_dev": 474, "events_all": 48572, "events_kept": 31027, "train_kept": 17301, "train_orig": 27509}

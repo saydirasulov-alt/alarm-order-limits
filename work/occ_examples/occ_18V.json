@@ -1,0 +1,32 @@
+{
+ "order": {
+  "reference_edges": 69,
+  "testable_edges": 39,
+  "parent_first": 17,
+  "reversed": 2,
+  "no_reliable_order": 20,
+  "reversed_robust_to_blocks": 2,
+  "parent_first_robust_to_blocks": 15,
+  "reversed_beyond_counts": 1,
+  "parent_first_beyond_counts": 13,
+  "reversed_beyond_counts_bh": 1,
+  "parent_first_beyond_counts_bh": 12,
+  "pooled_parent_first_share_untied": 0.7014500258933195,
+  "pooled_parent_first_share_all": 0.68202416918429,
+  "tie_share": 0.02769385699899295,
+  "episodes": 2792,
+  "reversed_share_of_testable": 0.05128205128205128
+ },
+ "convergence": {
+  "iterations_run": 40,
+  "iteration_cap": 300,
+  "converged": true,
+  "edges": 38,
+  "f1_ceiling_at_cap": 1.0,
+  "verdict": "converged (search stopped because no move improved the score)"
+ },
+ "estimate": {
+  "edges": 38,
+  "f1_vs_reference": 0.5233644859813084
+ }
+}

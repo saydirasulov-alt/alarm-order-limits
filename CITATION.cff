@@ -1,0 +1,85 @@
+cff-version: 1.2.0
+message: "If you use this code, protocol or results, please cite the paper below."
+title: "Alarm-Order Limits on Causal Discovery in Telecom Networks: code, protocol and results"
+type: software
+license: MIT
+authors:
+  - family-names: Saydirasulov
+    given-names: Norkobil
+    orcid: "https://orcid.org/0009-0009-3883-9403"
+  - family-names: Zohirov
+    given-names: Kudratjon
+    orcid: "https://orcid.org/0000-0003-0170-1098"
+  - family-names: Davronbekov
+    given-names: Dilmurod
+    orcid: "https://orcid.org/0000-0003-1193-7918"
+  - family-names: Rakhimov
+    given-names: Kholmurot
+    orcid: "https://orcid.org/0009-0005-5889-1373"
+  - family-names: Alimov
+    given-names: Khakim
+    orcid: "https://orcid.org/0000-0003-3519-2789"
+  - family-names: Khudoykulov
+    given-names: Shohruh
+    orcid: "https://orcid.org/0009-0003-2448-9904"
+  - family-names: Kurbanov
+    given-names: Janibek
+    orcid: "https://orcid.org/0000-0002-4661-0045"
+  - family-names: Kamalov
+    given-names: Shukhrat
+    orcid: "https://orcid.org/0000-0002-2595-9344"
+  - family-names: Choryorkulov
+    given-names: Giyos
+  - family-names: Boboeva
+    given-names: Feruza
+    orcid: "https://orcid.org/0009-0006-7034-6893"
+  - family-names: Khayrullaev
+    given-names: Alisher
+    orcid: "https://orcid.org/0009-0005-5060-1079"
+keywords:
+  - root-cause analysis
+  - OCC audit
+  - causal discovery
+  - topological Hawkes process
+  - timing non-identifiability
+  - reference ceiling
+  - telecommunication networks
+  - gCastle
+preferred-citation:
+  type: article
+  title: "Alarm-Order Limits on Causal Discovery in Telecom Networks"
+  authors:
+    - family-names: Saydirasulov
+      given-names: Norkobil
+      orcid: "https://orcid.org/0009-0009-3883-9403"
+    - family-names: Zohirov
+      given-names: Kudratjon
+      orcid: "https://orcid.org/0000-0003-0170-1098"
+    - family-names: Davronbekov
+      given-names: Dilmurod
+      orcid: "https://orcid.org/0000-0003-1193-7918"
+    - family-names: Rakhimov
+      given-names: Kholmurot
+      orcid: "https://orcid.org/0009-0005-5889-1373"
+    - family-names: Alimov
+      given-names: Khakim
+      orcid: "https://orcid.org/0000-0003-3519-2789"
+    - family-names: Khudoykulov
+      given-names: Shohruh
+      orcid: "https://orcid.org/0009-0003-2448-9904"
+    - family-names: Kurbanov
+      given-names: Janibek
+      orcid: "https://orcid.org/0000-0002-4661-0045"
+    - family-names: Kamalov
+      given-names: Shukhrat
+      orcid: "https://orcid.org/0000-0002-2595-9344"
+    - family-names: Choryorkulov
+      given-names: Giyos
+    - family-names: Boboeva
+      given-names: Feruza
+      orcid: "https://orcid.org/0009-0006-7034-6893"
+    - family-names: Khayrullaev
+      given-names: Alisher
+      orcid: "https://orcid.org/0009-0005-5060-1079"
+  year: 2026
+  status: submitted

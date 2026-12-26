@@ -1,0 +1,73 @@
+% Figure 1: OCC audit. Vector figure drawn entirely with TikZ.
+% All measurements are in mm; no external raster or AI-generated artwork.
+% This file intentionally uses journal-style rules and direct typesetting.
+\definecolor{occink}{HTML}{1E2932}
+\definecolor{occmute}{HTML}{53616A}
+\definecolor{occrule}{HTML}{C2C9CD}
+\definecolor{occblue}{HTML}{205F85}
+\definecolor{occwarm}{HTML}{984729}
+\begin{tikzpicture}[x=1mm,y=-1mm,
+  every node/.style={inner sep=0pt,outer sep=0pt,font=\sffamily\fontsize{9.8}{11.7}\selectfont,text=occink}]
+  \path[use as bounding box] (0,0) rectangle (154,116);
+
+  % PANEL (a): simple two-row tabulation of an illustrative ordering example
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{11.8}{13}\selectfont] at (0,4.0) {(a) Illustrative alarm order};
+  \node[anchor=east,text=occmute,font=\sffamily\fontsize{8.7}{10}\selectfont] at (154,4.0) {Four episodes; not empirical data};
+  \draw[occrule,line width=0.45pt] (0,9) -- (154,9);
+
+  \node[anchor=west,text=occmute,font=\sffamily\bfseries\fontsize{9.2}{11}\selectfont] at (2,15) {Expert edge};
+  \foreach \x/\n in {47/1,67/2,87/3,107/4}{
+    \node[anchor=center,text=occmute,font=\sffamily\bfseries\fontsize{9.2}{11}\selectfont] at (\x,15) {Episode \n};
+  }
+  \node[anchor=west,text=occmute,font=\sffamily\bfseries\fontsize{9.2}{11}\selectfont] at (124,15) {Summary};
+  \draw[occrule,line width=0.36pt] (0,19) -- (154,19);
+
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.7}{13}\selectfont] at (2,26) {$A\rightarrow B$};
+  \foreach \x/\s in {47/{A\rightarrow B},67/{A\rightarrow B},87/{B\rightarrow A},107/{A\rightarrow B}}{
+    \node[anchor=center,font=\sffamily\fontsize{9.8}{11}\selectfont] at (\x,26) {$\s$};
+  }
+  \node[anchor=west,text=occblue,font=\sffamily\bfseries\fontsize{9.8}{12}\selectfont] at (124,26) {3/4 parent-first};
+  \draw[occrule,line width=0.3pt] (0,32) -- (154,32);
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.7}{13}\selectfont] at (2,39) {$C\rightarrow D$};
+  \foreach \x/\s in {47/{D\rightarrow C},67/{D\rightarrow C},87/{C\rightarrow D},107/{D\rightarrow C}}{
+    \node[anchor=center,font=\sffamily\fontsize{9.8}{11}\selectfont] at (\x,39) {$\s$};
+  }
+  \node[anchor=west,text=occwarm,font=\sffamily\bfseries\fontsize{9.8}{12}\selectfont] at (124,39) {3/4 child-first};
+  \draw[occrule,line width=0.45pt] (0,45) -- (154,45);
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.9}{10.8}\selectfont] at (2,49) {Within-episode arrows represent observed time order, not a claim about causation.};
+
+  % PANEL (b): three diagnostics, no decorative cards
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{11.8}{13}\selectfont] at (0,57) {(b) OCC audit};
+  \node[anchor=east,text=occmute,font=\sffamily\fontsize{8.7}{10}\selectfont] at (154,57) {Example outputs: Huawei 24V microwave};
+  \draw[occrule,line width=0.45pt] (0,62) -- (154,62);
+
+  % Header; 3 columns, 3 checks
+  \node[anchor=west,text=occmute,font=\sffamily\bfseries\fontsize{9.1}{11}\selectfont] at (2,67) {Check};
+  \node[anchor=west,text=occmute,font=\sffamily\bfseries\fontsize{9.1}{11}\selectfont] at (48,67) {Computation};
+  \node[anchor=west,text=occmute,font=\sffamily\bfseries\fontsize{9.1}{11}\selectfont] at (105,67) {Reported result};
+  \draw[occrule,line width=0.35pt] (0,71) -- (154,71);
+
+  % O: n=73, counts = 22+27+24
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.7}{12}\selectfont] at (2,77.5) {O\; Order reliability};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,75.7) {First alarm per episode;};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,80.8) {order tests and sensitivity checks};
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.6}{11.2}\selectfont] at (105,75.7) {22 / 27 / 24 \;($n=73$)};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.1}{10}\selectfont] at (105,80.8) {parent-first / no reliable order / child-first};
+  \draw[occrule,line width=0.30pt] (0,85) -- (154,85);
+
+  % C: ceiling exactly identified as theoretical
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.7}{12}\selectfont] at (2,91.5) {C\; Convergence};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,89.7) {Inspect stopping rule;};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,94.8) {compute cap-implied F1 bound};
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.3}{11}\selectfont] at (105,89.7) {$m=20$: F1 $\leq 0.255$};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.2}{10}\selectfont] at (105,94.8) {bound; 80 iterations: F1 $=0.352$};
+  \draw[occrule,line width=0.30pt] (0,99) -- (154,99);
+
+  % C: reference ceiling
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.7}{12}\selectfont] at (2,105.5) {C\; Reference ceiling};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,103.7) {Bound F1 vs generating graph};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.8}{10.5}\selectfont] at (48,108.8) {for assumed reference overlap};
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{9.1}{11}\selectfont] at (105,103.7) {$\rho=0.9$: F1$(G)\in[0.23,0.48]$};
+  \node[anchor=west,text=occmute,font=\sffamily\fontsize{8.1}{10}\selectfont] at (105,108.8) {sensitivity interval, not a CI};
+  \draw[occrule,line width=0.45pt] (0,113) -- (154,113);
+\end{tikzpicture}
