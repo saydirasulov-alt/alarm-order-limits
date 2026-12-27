@@ -13,7 +13,7 @@ for n in 24V_439N_Microwave:3:60:24V:hop1:1 25V_474N_Microwave:3:60:25V:hop1:1 1
       --search-log thp_log_${d}_holdout_${hop}_delta0.1.json --out "$TMP/occ_$t" >/dev/null 2>&1
   diff -q occ_examples/occ_$t.md "$TMP/occ_$t.md" >/dev/null && echo "3. OCC audit $t: report identical to occ_examples/occ_$t.md (Table 1)"
 done
-python MAKE_FIGS.py >/dev/null 2>&1 && python MAKE_FIG4.py >/dev/null 2>&1 && echo "4. figures 2-5 regenerated in ../paper/figs"
+python MAKE_FIGS.py >/dev/null 2>&1 && python MAKE_FIG4.py >/dev/null 2>&1 && echo "4. figures regenerated in ../paper/figs"
 if command -v pdflatex >/dev/null 2>&1; then
   bash MAKE_FIG1_TIKZ.sh && echo "5. Figure 1 regenerated from canonical TikZ source"
 else
